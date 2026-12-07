@@ -119,13 +119,23 @@ footer a{color:inherit}
 .no{display:inline-grid;place-items:center;min-width:24px;height:24px;margin-right:8px;border-radius:50%;background:var(--soft);color:var(--brand);font-size:13px;font-weight:700}
 main.wrap{padding:28px 20px 88px}
 button.go{background:var(--orange);color:#fff}
+.closed{margin-top:22px;background:var(--orange);color:#fff;border-radius:16px;padding:20px 22px;max-width:36em;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.closed b{display:block;font-size:clamp(20px,4.6vw,26px);font-weight:900;letter-spacing:-.02em;margin-bottom:8px}
+.closed span{display:block;font-size:16px;line-height:1.6}
+.closed small{display:block;margin:10px 0 0;font-size:13px;opacity:.9}
+.closed a{color:#fff;text-decoration:underline}
 </style>
 </head>
 <body>
-<header class="hero"><div class="ribbon"><span>신청링크</span></div>
+<header class="hero"><div class="ribbon"><span>모집마감</span></div>
   <div class="wrap">
     <div class="big" role="img" aria-label="2026 SIR">2026<br>SIR<i class="dot"></i><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0Q13 11 24 12Q13 13 12 24Q11 13 0 12Q11 11 12 0Z"/></svg></div>
     <h1 class="sub"><span class="t">사회적가치투자 SIR대회</span><br><span class="g">소셜투자자로 참여하기</span></h1>
+    <div class="closed" role="status">
+      <b>소셜투자자 모집이 마감되었습니다</b>
+      <span>보내주신 관심에 감사드립니다. 신청하신 분들께는 이메일과 문자로 12월 9일 행사 안내가 발송되었습니다.</span>
+      <small>문의 : 최나현 사회혁신팀 선임연구원 (<a href="mailto:trami@makehope.org">trami@makehope.org</a>, 02-6395-1433)</small>
+    </div>
     <p>소셜디자이너의 제안을 듣고, 묻고, 모의투자로 지지해 주세요. 응원은 흔적을 남기지만, 투자는 변화를 남깁니다.</p>
     <div class="purse" aria-label="입장 시 지급되는 임팩트코인">
       <div class="coin"><div><b>100</b><span>만원 · 청년</span></div></div>
@@ -157,12 +167,12 @@ button.go{background:var(--orange);color:#fff}
       <dt>모집</dt><dd><b>200명 (선착순)</b></dd>
     </dl>
     <div class="dates">
-      <div class="on" style="grid-column:1/-1">모집 마감 이후 신청자는 대기 명단에 등록되며, 취소 인원이 발생할 경우 순서대로 참여 안내를 드립니다.</div>
+      <div class="on" style="grid-column:1/-1">소셜투자자 모집이 마감되었습니다.</div>
       
     </div>
   </section>
 
-  <form id="f" novalidate>
+  <form id="f" novalidate style="display:none">
     <div id="out"></div>
     <div class="submit">
       <button class="go" type="submit">제출하기</button>
